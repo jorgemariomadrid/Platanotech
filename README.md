@@ -6,13 +6,12 @@ PlatanoTech es una aplicación móvil desarrollada para dispositivos Android que
 
 La aplicación permite registrar fincas, gestionar labores agrícolas, consultar información técnica del cultivo, generar reportes y recibir alertas sobre actividades importantes como la cosecha, contribuyendo a mejorar la productividad, organización y toma de decisiones en el manejo del cultivo.
 
----
+
 
  Objetivo General
 
 Desarrollar una aplicación móvil Android que facilite el registro, seguimiento y administración de las actividades del cultivo de plátano, permitiendo a los productores llevar un control organizado de sus procesos productivos mediante herramientas tecnológicas accesibles.
 
----
 
 Objetivos Específicos
 
@@ -45,7 +44,7 @@ Características Principales
 - Ubicación de fincas mediante GPS.
 - Funcionamiento Offline mediante SQLite.
 
----
+
 
  Tecnologías Utilizadas
 
@@ -59,7 +58,7 @@ Características Principales
 - Git
 - GitHub
 
----
+
 
  Arquitectura del Proyecto
 
@@ -87,7 +86,7 @@ Jorge Mario Madrid Velásquez
 - Ingeniería de Sistemas
 - Universidad Nacional Abierta y a Distancia (UNAD)
 
----
+
 
  Instalación
 
@@ -102,7 +101,7 @@ Jorge Mario Madrid Velásquez
 
 ```bash
 git clone https://github.com/USUARIO/PlatanoTech.git
-```
+
 
 Abrir el proyecto desde Android Studio.
 
@@ -110,18 +109,20 @@ Esperar la sincronización de Gradle.
 
 Ejecutar la aplicación en un dispositivo físico o emulador Android.
 
----
+
 
  Manual de Uso
 
  1. Registro de Usuario
+
+<img width="350" height="762" alt="registro" src="https://github.com/user-attachments/assets/31a7033f-8879-4a8a-b06a-11fea4a661ba" />
 
 - Abrir la aplicación.
 - Seleccionar Registrarse
 - Ingresar la información solicitada.
 - Crear la cuenta.
 
----
+
 
  2. Inicio de Sesión
 
@@ -132,9 +133,11 @@ Ejecutar la aplicación en un dispositivo físico o emulador Android.
 - Escribir la contraseña.
 - Presionar Iniciar Sesión
 
----
+
 
  3. Registro de Finca
+
+<img width="255" height="567" alt="image" src="https://github.com/user-attachments/assets/01f2a846-bddb-424d-af87-df9b84ffde57" />
 
 - Seleccionar **Mis Fincas**.
 - Presionar **Agregar Finca**.
@@ -146,9 +149,11 @@ Ejecutar la aplicación en un dispositivo físico o emulador Android.
   - Ubicación GPS
 - Guardar la información.
 
----
+
 
  4. Registro de Actividades
+
+<img width="339" height="754" alt="image" src="https://github.com/user-attachments/assets/073c8c20-2c4f-4bc2-8dd3-0c0ff864afaa" />
 
 Seleccionar la finca y registrar cualquiera de las siguientes actividades:
 
@@ -171,6 +176,8 @@ Para cada actividad se registra:
 
  5. Consulta de Reportes
 
+ <img width="259" height="576" alt="image" src="https://github.com/user-attachments/assets/5d7c24b1-6022-4577-af49-548bc73716da" />
+
 Desde el menú **Reportes** es posible:
 
 - Consultar costos.
@@ -178,15 +185,19 @@ Desde el menú **Reportes** es posible:
 - Filtrar por fechas.
 - Obtener el total invertido por actividad.
 
----
+
 
  6. Alertas
 
+<img width="305" height="679" alt="image" src="https://github.com/user-attachments/assets/5a56d2a9-e2bb-4c0d-8b8f-adbffb03efd2" />
+
 El sistema informa automáticamente sobre las fechas próximas de cosecha mediante alertas con diferentes niveles de prioridad.
 
----
 
 7. Material Educativo
+
+<img width="299" height="665" alt="image" src="https://github.com/user-attachments/assets/a7828dcf-9fa4-42ee-afe3-4d1dba728632" />
+
 
 La aplicación incluye información relacionada con:
 
@@ -198,16 +209,15 @@ La aplicación incluye información relacionada con:
 - Manejo del cultivo
 - Cosecha
 
----
+
  Base de Datos
 
 La aplicación utiliza una base de datos local SQLite para almacenar la información del usuario y de las actividades realizadas.
 
-Esto permite trabajar sin conexión a Internet.
+Esto permite trabajar sin conexión a Internet
 
----
 
----
+
 
 # Futuras Mejoras
 
