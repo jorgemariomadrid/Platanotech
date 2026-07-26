@@ -1,0 +1,34 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Sesion20" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.Sesion20" parent="Base.Theme.Sesion20" />
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Design.NoActionBar" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.Design.NoActionBar" parent="Base.Theme.Design.NoActionBar" />
+    <!-- Tema DatePicker. -->
+
+    <style name="CustomDatePickerTheme" parent="ThemeOverlay.Material3.MaterialCalendar">
+
+        <!-- Color del fondo del calendario -->
+        <item name="materialCalendarStyle">@style/CustomMaterialCalendar</item>
+
+    </style>
+
+    <style name="CustomMaterialCalendar" parent="Widget.Material3.MaterialCalendar">
+
+        <!-- Color del texto principal -->
+        <item name="android:textColorPrimary">@color/black</item>
+
+        <!-- Color del texto secundario (días no seleccionados) -->
+        <item name="android:textColorSecondary">@color/black</item>
+
+    </style>
+</resources>

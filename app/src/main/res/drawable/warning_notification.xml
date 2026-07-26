@@ -1,0 +1,23 @@
+<vector xmlns:aapt="http://schemas.android.com/aapt" xmlns:android="http://schemas.android.com/apk/res/android" android:autoMirrored="true" android:height="33.828125dp" android:viewportHeight="433" android:viewportWidth="448" android:width="35dp">
+      
+    <path android:pathData="M8.55,390.5L193.4,21.69c0,0 26.41,-31.5 52.81,0C272.63,53.2 426.41,392.35 426.41,392.35s3.11,18.53 -27.96,18.53s-361.94,0 -361.94,0S13.21,410.88 8.55,390.5z">
+            
+        <aapt:attr name="android:fillColor">
+                  
+            <gradient android:centerX="216.7" android:centerY="393.79" android:gradientRadius="296.7" android:type="radial">
+                        
+                <item android:color="#FFF4D708" android:offset="0"/>
+                        
+                <item android:color="#FFFCB400" android:offset="1"/>
+                      
+            </gradient>
+                
+        </aapt:attr>
+          
+    </path>
+      
+    <path android:fillColor="#00000000" android:pathData="M8.55,390.5L193.4,21.69c0,0 26.41,-31.5 52.81,0C272.63,53.2 426.41,392.35 426.41,392.35s3.11,18.53 -27.96,18.53s-361.94,0 -361.94,0S13.21,410.88 8.55,390.5z" android:strokeColor="#E2A713" android:strokeWidth="5"/>
+      
+    <path android:fillColor="#FF000000" android:pathData="M212.5,292.63c-13.17,-79.97 -19.75,-123.12 -19.75,-129.45c0,-7.7 2.55,-13.93 7.66,-18.68c5.11,-4.75 10.87,-7.12 17.29,-7.12c6.95,0 12.82,2.54 17.61,7.6s7.19,11.02 7.19,17.88c0,6.54 -6.67,49.8 -20,129.77H212.5zM239.5,330.8c0,6.1 -2.16,11.3 -6.47,15.61c-4.31,4.31 -9.46,6.47 -15.45,6.47c-6.1,0 -11.3,-2.16 -15.61,-6.47c-4.31,-4.31 -6.47,-9.52 -6.47,-15.61c0,-5.99 2.15,-11.14 6.47,-15.45s9.52,-6.47 15.61,-6.47c5.99,0 11.14,2.16 15.45,6.47S239.5,324.81 239.5,330.8z"/>
+    
+</vector>

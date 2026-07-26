@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "721466412911",
+    "project_id": "platanotech",
+    "storage_bucket": "platanotech.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:721466412911:android:141e85b1707ec23093a29a",
+        "android_client_info": {
+          "package_name": "com.platanotech.sesion20"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "721466412911-p9nh8bhjueka802ahmvm55riph9eki97.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.platanotech.sesion20",
+            "certificate_hash": "4bbcba773bdc42f62cd5ae4f50f3e5bd16acd8ea"
+          }
+        },
+        {
+          "client_id": "721466412911-h4jipb0npfrtb3vj7vs60pg6ns4np7v8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYoFXv_r__5UVT8nHGFvZEW1HkzpCefXs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "721466412911-h4jipb0npfrtb3vj7vs60pg6ns4np7v8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
